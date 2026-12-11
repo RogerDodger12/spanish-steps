@@ -1,0 +1,11 @@
+{
+  "name": "Spanish Steps",
+  "short_name": "Spanish Steps",
+  "description": "English to Spanish flashcards in three levels that work offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9f3ee",
+  "theme_color": "#55697a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
