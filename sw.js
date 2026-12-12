@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION whenever any app file, the deck or the audio changes.
-var VERSION = "spanish-steps-v10";
+var VERSION = "spanish-steps-v11";
 var FILES = ["./", "index.html", "style.css", "app.js", "deck.js", "audio_map.js", "slow_map.js", "pron.js", "audio.bin", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", function (e) {
